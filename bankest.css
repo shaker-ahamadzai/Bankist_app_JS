@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background-color:rgb(240, 239, 239);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.welcome_text {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.login_input {
+    width: 90px;
+    padding: 8px 10px;
+    margin: 0 5px;
+    border-radius: 20px;
+    border: none;
+    text-align: center;
+    font-size: 15px;
+    background-color: rgb(255, 254, 254);
+}
+
+.login_btn {
+    font-size: 22px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.app {
+    width: 70%;
+    height: 80vh;
+    margin: 30px auto;
+    opacity: 0;
+    transition: all 1s;
+}
+
+.balance {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.date {
+    color: #7e7a7a;
+
+}
+
+.balance p {
+    font-size: 50px;
+}
+
+.move-trans-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.movements {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 53%;
+    height: 60vh;
+    overflow:auto;
+}
+
+.single-movement {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 1px solid #cccccc8f;
+}
+
+.movement-value {
+    font-size: 20px;
+}
+
+.movement-type-deposit {
+    padding: 2px 7px;
+    font-size: 18px;
+    text-transform: uppercase;
+    color: #fff;
+    border-radius: 10px;
+    background: linear-gradient(to top left,  #39b385,#9be15d);
+}
+
+.movement-type-whitedrawl {
+    padding: 2px 7px;
+    font-size: 18px;
+    text-transform: uppercase;
+    color: #fff;
+    border-radius: 10px;
+    background: linear-gradient(to top left,#e52a5a,#ff585f);
+}
+
+.movement-date {
+    margin-left: -45%;
+}
+
+
+.transfer {
+    width: 45%;
+    height: 60vh;
+}
+
+.transfer-money {
+    border-radius: 10px;
+    background-image: linear-gradient(to top left, #ffb003, #ffcb03);
+    padding: 30px 20px;
+    margin-bottom: 15px;
+}
+
+.request-loan {
+    background-image: linear-gradient(to top left, #39b385,#9be15d);
+}
+
+.close-account {
+    background-image: linear-gradient(to top left, #e52a5a,#ff585f);
+}
+
+.inputs {
+    display: flex;
+    align-items: center;
+}
+
+.transfer-money input {
+    width: 200px;
+    padding: 10px;
+    margin: 10px 5px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: #f6f5f5aa;
+}
+
+.transfer-money button {
+    padding: 2px 15px;
+    font-size: 25px;
+    border: none;
+    background-color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.transfer-money button:active {
+    opacity: .7;
+}
+
+.transfer-money .info {
+    display: flex;
+    align-items: center;
+}
+
+.p1 {
+    margin: 0 65px;
+}
+
+.p2 {
+    margin: 0 0 0 65px;
+}
+
+.account-info {
+    width: 100%;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+
+.statement {
+    display: flex;
+    align-items: center;
+}
+
+.statement p {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.statement button {
+    font-size: 16px;
+    border: none;
+    background-color: transparent;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.in {
+    color: #39b385;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.out {
+    color: #c50d0d;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.intrest {
+    color: #39b385;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.btnSort:hover {
+    opacity: .8;
+    cursor: pointer;
+}
+/* 
+.movement-deposit {
+    border-radius: 10px;
+    margin: 10px 50px;
+    background-image: linear-gradient(to top left, #39b385,#9be15d);
+}
+
+/* .transfer_money {
+    background-image: linear-gradient(to top left, #ffb003, #ffcb03);
+}
+
+.request_money {
+    background-image: linear-gradient(to top left, #39b385,#9be15d);
+}
+
+.close_account {
+    background-image: linear-gradient(to top left, #e52a5a,#ff585f);
+} */

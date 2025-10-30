@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bankist</title>
+    <link rel="stylesheet" href="bankest.css" />
+  </head>
+  <body>
+    <nav>
+      <p class="welcome_text">Log in to get started</p>
+      <h1>Logo</h1>
+      <form class="login">
+        <input
+          type="text"
+          placeholder="user"
+          class="login_input login_input_user"
+        />
+        <input
+          type="text"
+          placeholder="PIN"
+          maxlength="4"
+          class="login_input login_input_pin"
+        />
+        <button class="login_btn">&rarr;</button>
+      </form>
+    </nav>
+
+    <main class="app">
+      <div class="balance">
+        <div>
+          <h2>Current balance</h2>
+          <span>As of <span class="date">13/03/2024,2:12</span></span>
+        </div>
+          <p class="balance-label">25 952,59 &euro;</p>
+      </div>
+      <div class="move-trans-container">
+        <div class="movements">
+          <div class="single-movement">
+            <div class="movement-type-deposit">2 Deposit</div>
+            <div class="movement-date">02/12/2024</div>
+            <div class="movement-value">1200 &euro;</div>
+          </div>
+
+          <div class="single-movement">
+            <div class="movement-type-whitedrawl">4 Whitedrawl</div>
+            <div class="movement-date">02/12/2024</div>
+            <div class="movement-value">-3200 &euro;</div>
+          </div>
+
+        </div>
+        <div class="transfer">
+          <div class="transfer-money">
+            <h3>Transfer money</h3>
+            <div class="inputs">
+              <form>
+                <input type="text" class="trans-acc">
+                <input type="number" class="trans-mo">
+                <button class="tr-form-btn">&rarr;</button>
+              </form>
+            </div>
+            <div class="info">
+                <p class="p1">Transfer To</p>
+                <p class="p2">Ammount</p>
+            </div>
+          </div>
+
+          <div class="transfer-money request-loan">
+            <h3>Request loan</h3>
+            <div class="inputs">
+              <form>
+                <input type="text" class="requestLoanInput">
+                <button class="requestLoanBtn">&rarr;</button>
+              </form>
+            </div>
+            <div class="info">
+                <p class="p1">Amount</p>
+            </div>
+          </div>
+
+          <div class="transfer-money close-account">
+            <h3>Close Account</h3>
+            <div class="inputs">
+              <form>
+                <input type="text" class="closeAccountUser">
+                <input type="text" class="closeAccountPin">
+                <button class="closeAccBtn">&rarr;</button>
+              </form>
+            </div>
+            <div class="info">
+                <p class="p1">Confirm User</p>
+                <p class="p2">Confirm PIN</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="account-info">
+        <div class="statement">
+          <p>IN <span class="in"> 27 035,20&euro; </span></p>
+          <p>OUT<span class="out"> 1082,61&euro;</span></p>
+          <p>INTREST <span class="intrest">323,48&euro; </span></p>
+          <button class="btnSort">&downarrow; SORT</button>
+        </div>
+        <div class="login-time">You will be logged out in <span class="logout-timer">9:21:2</span></div>
+      </div>
+    </main>
+
+
+    <script src="js/bankist.js"></script>
+  </body>
+</html>
